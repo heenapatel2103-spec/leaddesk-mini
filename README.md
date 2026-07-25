@@ -178,7 +178,7 @@ I used AI to pressure-test the database model, validation edge cases, authentica
 
 ## Walkthrough Video
 
-- **Loom walkthrough:** `[ADD LOOM LINK BEFORE SUBMISSION]`
+- **Loom walkthrough:** [Watch the Loom walkthrough](https://www.loom.com/share/12afc40ce651411ba77a91bf179d1dca)
 
 ## Walkthrough Outline
 
